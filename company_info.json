@@ -1,0 +1,52 @@
+{
+  "SBER": {
+    "name": "Сбер",
+    "lot": 1,
+    "instrument_id": "e6123145-9665-43e0-8413-cd61b8aa9b13"
+  },
+  "GAZP": {
+    "name": "Газпром",
+    "lot": 10,
+    "instrument_id": "962e2a95-02a9-4171-abd7-aa198dbe643a"
+  },
+  "LKOH": {
+    "name": "Лукойл",
+    "lot": 1,
+    "instrument_id": "02cfdf61-6298-4c0f-a9ca-9cabc82afaf3"
+  },
+  "ROSN": {
+    "name": "Роснефть",
+    "lot": 1,
+    "instrument_id": "fd417230-19cf-4e7b-9623-f7c9ca18ec6b"
+  },
+  "NVTK": {
+    "name": "Новатэк",
+    "lot": 1,
+    "instrument_id": "0da66728-6c30-44c4-9264-df8fac2467ee"
+  },
+  "TATN": {
+    "name": "Татнефть",
+    "lot": 1,
+    "instrument_id": "88468f6c-c67a-4fb4-a006-53eed803883c"
+  },
+  "MTSS": {
+    "name": "МТС",
+    "lot": 10,
+    "instrument_id": "cd8063ad-73ad-4b31-bd0d-93138d9e99a2"
+  },
+  "MOEX": {
+    "name": "Мосбиржа",
+    "lot": 10,
+    "instrument_id": "5e1c2634-afc4-4e50-ad6d-f78fc14a539a"
+  },
+  "MGNT": {
+    "name": "Магнит",
+    "lot": 1,
+    "instrument_id": "ca845f68-6c43-44bc-b584-330d2a1e5eb7"
+  },
+  "CHMF": {
+    "name": "Северсталь",
+    "lot": 1,
+    "instrument_id": "fa6aae10-b8d5-48c8-bbfd-d320d925d096"
+  }
+}
